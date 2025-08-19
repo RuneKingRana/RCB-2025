@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RCB – IPL 2025 Champions!</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="squad-slider.css">
+  <link rel="icon" type="image/png" href="assets/rcb-logo.png">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <img src="assets/full_squad.jpg" alt="RCB Winning Moment" class="hero-bg" />
+    <canvas id="confetti-canvas"></canvas>
+    <h1 class="hero-title">🏆 RCB – IPL 2025 Champions!</h1>
+    <p class="hero-subtext">History made. Pride earned. Bangalore roars!</p>
+    <a href="#highlights" class="hero-btn">Relive the Victory</a>
+  </section>
+
+  <!-- Victory Highlights Section -->
+  <section class="highlights" id="highlights">
+    <h2 class="section-title">Victory Highlights</h2>
+    <div class="highlight-slider">
+      <button class="slider-btn prev">&#10094;</button>
+      <div class="highlight-card">
+        <div class="card-inner">
+          <div class="card-front"></div>
+          <div class="card-back"></div>
+        </div>
+      </div>
+      
+      <button class="slider-btn next">&#10095;</button>
+    </div>
+    <div class="timeline">
+      <h3 class="timeline-title">RCB's Road to Glory</h3>
+      <div class="timeline-events">
+        <div class="timeline-event">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-match">Group Stage</span>RCB finished 2nd on the table with 9 wins with 9 different Player of the match.</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-match">Qualifier 1</span>RCB beat PBKS by 8 wickets.Suyash 3/17(3), Salt 56*(27).</div>
+        </div>
+        <div class="timeline-event">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content"><span class="timeline-match">Final</span>RCB beat PBKS by 6 runs. virat 43(35), Krunal 2/17(4).</div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Squad Tribute Section -->
+  <section class="squad" id="squad">
+    <h2 class="section-title">Squad Tribute</h2>
+    <div class="squad-card-container">
+      <button class="squad-arrow left" aria-label="Previous Player">&#10094;</button>
+      <div class="squad-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <!-- JS will fill image, name, role -->
+          </div>
+          <div class="card-back">
+            <!-- JS will fill player stats -->
+          </div>
+        </div>
+      </div>
+      <button class="squad-arrow right" aria-label="Next Player">&#10095;</button>
+    </div>
+    </div>
+  </section>
+
+  <!-- Fan Wall Section -->
+  <section class="fanwall" id="fanwall">
+    <h2 class="section-title">Fan Wall</h2>
+    <div class="squad-card-container fan-slider">
+      <button class="squad-arrow left" aria-label="Previous Fan">&#10094;</button>
+      <div class="squad-card fan-card fan-msg-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="fan-msg-text">"Finally! Years of waiting worth it. RCB Champions!"</div>
+            <div class="fan-msg-author">— Amit, Bengaluru</div>
+          </div>
+          <div class="card-back">
+            <div class="fan-msg-emojis">👏 🔥 ❤️ 🙌 🏆</div>
+          </div>
+        </div>
+      </div>
+      <button class="squad-arrow right" aria-label="Next Fan">&#10095;</button>
+    </div>
+    <div class="fanwall-hashtag">
+      <span>Share your joy: </span>
+      <a href="https://twitter.com/hashtag/EeSalaCupNamde" target="_blank" rel="noopener noreferrer" class="hashtag-link">#EeSalaCupNamde</a>
+    </div>
+  </section>
+
+  <!-- Merchandise Section -->
+  <section class="merch" id="merch">
+    <h2 class="section-title">RCB Merchandise</h2>
+    <div class="squad-card-container merch-slider">
+      <button class="squad-arrow left" aria-label="Previous Product">&#10094;</button>
+      <div class="squad-card merch-card merch-msg-card">
+  <div class="card-inner">
+    <div class="card-front"></div>
+    <div class="card-back"></div>
+  </div>
+</div>
+      <button class="squad-arrow right" aria-label="Next Product">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo-socials">
+      <img src="assets/rcb_logo.png" alt="RCB Logo" class="rcb-logo floating" />
+    </div>
+    <div class="footer-text">
+      Created by Runekingrana. Powered by Victory.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="fireworks.js"></script>
+</body>
+</html>
